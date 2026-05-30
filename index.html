@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N-Level Exam Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Segoe UI, Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+        }
+
+        .english {
+            border-left: 5px solid #0eea5f;
+        }
+
+        .tamil {
+            border-left: 5px solid #ef4444;
+        }
+
+        .math {
+            border-left: 5px solid #f59e0b;
+        }
+
+        .science {
+            border-left: 5px solid #06b6d4;
+        }
+
+        .cpa {
+            border-left: 5px solid #8b5cf6;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #1e293b;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #2563eb;
+            padding: 14px;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #334155;
+            text-align: center;
+        }
+
+        tr:hover {
+            background: #334155;
+        }
+
+        .badge {
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .green {
+            background: #166534;
+        }
+
+        .red {
+            background: #991b1b;
+        }
+
+        .orange {
+            background: #92400e;
+        }
+
+        .blue {
+            background: #155e75;
+        }
+
+        .purple {
+            background: #6b21a8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>📚 2026 N-Level Exam Dashboard</h1>
+    <p class="subtitle">Exam Schedule Timeline</p>
+
+    <div class="cards">
+
+        <div class="card english">
+            <h3>English</h3>
+            <p>4 Components</p>
+        </div>
+
+        <div class="card tamil">
+            <h3>Basic Tamil</h3>
+            <p>3 Components</p>
+        </div>
+
+        <div class="card math">
+            <h3>Math (T)</h3>
+            <p>2 Papers</p>
+        </div>
+
+        <div class="card science">
+            <h3>Science (T)</h3>
+            <p>1 Paper</p>
+        </div>
+
+        <div class="card cpa">
+            <h3>CPA</h3>
+            <p>2 Components</p>
+        </div>
+
+    </div>
+
+    <table>
+
+        <tr>
+            <th>Date</th>
+            <th>Subject</th>
+            <th>Component</th>
+            <th>Time</th>
+        </tr>
+
+        <tr>
+            <td>13–17 Jul</td>
+            <td><span class="badge green">English</span></td>
+            <td>Oral</td>
+            <td>School Assigned</td>
+        </tr>
+
+        <tr>
+            <td>14–17 Jul</td>
+            <td><span class="badge red">Basic Tamil</span></td>
+            <td>Oral</td>
+            <td>School Assigned</td>
+        </tr>
+
+        <tr>
+            <td>14 Sep</td>
+            <td><span class="badge green">English</span></td>
+            <td>Paper 1</td>
+            <td>8:00 AM – 9:50 AM</td>
+        </tr>
+
+        <tr>
+            <td>14 Sep</td>
+            <td><span class="badge green">English</span></td>
+            <td>Paper 2</td>
+            <td>11:00 AM – 12:30 PM</td>
+        </tr>
+
+        <tr>
+            <td>15–16 Sep</td>
+            <td><span class="badge green">English</span></td>
+            <td>Listening</td>
+            <td>SEAB Assigned</td>
+        </tr>
+
+        <tr>
+            <td>22 Sep</td>
+            <td><span class="badge red">Basic Tamil</span></td>
+            <td>Paper 1</td>
+            <td>8:00 AM – 8:30 AM</td>
+        </tr>
+
+        <tr>
+            <td>22 Sep</td>
+            <td><span class="badge red">Basic Tamil</span></td>
+            <td>Paper 2</td>
+            <td>9:15 AM – 9:55 AM</td>
+        </tr>
+
+        <tr>
+            <td>24 Sep</td>
+            <td><span class="badge purple">CPA</span></td>
+            <td>Practical</td>
+            <td>8:00 AM – 9:30 AM</td>
+        </tr>
+
+        <tr>
+            <td>6 Oct</td>
+            <td><span class="badge orange">Math (T)</span></td>
+            <td>Paper 1</td>
+            <td>2:00 PM – 3:30 PM</td>
+        </tr>
+
+        <tr>
+            <td>8 Oct</td>
+            <td><span class="badge blue">Science (T)</span></td>
+            <td>Written Paper</td>
+            <td>8:00 AM – 9:15 AM</td>
+        </tr>
+
+        <tr>
+            <td>8 Oct</td>
+            <td><span class="badge purple">CPA</span></td>
+            <td>Written Paper</td>
+            <td>2:00 PM – 3:15 PM</td>
+        </tr>
+
+        <tr>
+            <td>13 Oct</td>
+            <td><span class="badge orange">Math (T)</span></td>
+            <td>Paper 2</td>
+            <td>8:00 AM – 9:30 AM</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
